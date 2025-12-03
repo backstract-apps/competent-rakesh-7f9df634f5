@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: competent-rakesh-7f9df634f5-srv
+spec:
+  selector:
+    app: competent-rakesh-7f9df634f5
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
